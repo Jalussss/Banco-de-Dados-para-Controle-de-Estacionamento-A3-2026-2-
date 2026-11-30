@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1740" height="1450" viewBox="0 0 1740 1450">
+<rect width="100%" height="100%" fill="#f7f9fc"/>
+<text x="40" y="42" font-family="Arial" font-size="30" font-weight="bold" fill="#17324d">Modelo lógico — estacionamento</text>
+<text x="40" y="72" font-family="Arial" font-size="17" fill="#40566e">Tabelas, chaves e relacionamentos por chave estrangeira (15 ligações)</text>
+<path d="M480,629 C260,629 260,799 40,799" fill="none" stroke="#8aa0b5" stroke-width="2"/>
+<circle cx="40" cy="799" r="4" fill="#527da5"/>
+<path d="M480,799 C565,799 565,224 650,224" fill="none" stroke="#8aa0b5" stroke-width="2"/>
+<circle cx="650" cy="224" r="4" fill="#527da5"/>
+<path d="M480,479 C565,479 565,224 650,224" fill="none" stroke="#8aa0b5" stroke-width="2"/>
+<circle cx="650" cy="224" r="4" fill="#527da5"/>
+<path d="M1090,224 C1165,224 1165,239 1240,239" fill="none" stroke="#8aa0b5" stroke-width="2"/>
+<circle cx="1240" cy="239" r="4" fill="#527da5"/>
+<path d="M480,149 C860,149 860,239 1240,239" fill="none" stroke="#8aa0b5" stroke-width="2"/>
+<circle cx="1240" cy="239" r="4" fill="#527da5"/>
+<path d="M480,309 C860,309 860,239 1240,239" fill="none" stroke="#8aa0b5" stroke-width="2"/>
+<circle cx="1240" cy="239" r="4" fill="#527da5"/>
+<path d="M480,989 C860,989 860,239 1240,239" fill="none" stroke="#8aa0b5" stroke-width="2"/>
+<circle cx="1240" cy="239" r="4" fill="#527da5"/>
+<path d="M480,1199 C860,1199 860,239 1240,239" fill="none" stroke="#8aa0b5" stroke-width="2"/>
+<circle cx="1240" cy="239" r="4" fill="#527da5"/>
+<path d="M1680,239 C1460,239 1460,599 1240,599" fill="none" stroke="#8aa0b5" stroke-width="2"/>
+<circle cx="1240" cy="599" r="4" fill="#527da5"/>
+<path d="M480,309 C860,309 860,599 1240,599" fill="none" stroke="#8aa0b5" stroke-width="2"/>
+<circle cx="1240" cy="599" r="4" fill="#527da5"/>
+<path d="M480,479 C565,479 565,599 650,599" fill="none" stroke="#8aa0b5" stroke-width="2"/>
+<circle cx="650" cy="599" r="4" fill="#527da5"/>
+<path d="M1090,224 C870,224 870,599 650,599" fill="none" stroke="#8aa0b5" stroke-width="2"/>
+<circle cx="650" cy="599" r="4" fill="#527da5"/>
+<path d="M1090,599 C870,599 870,949 650,949" fill="none" stroke="#8aa0b5" stroke-width="2"/>
+<circle cx="650" cy="949" r="4" fill="#527da5"/>
+<path d="M1680,239 C1460,239 1460,969 1240,969" fill="none" stroke="#8aa0b5" stroke-width="2"/>
+<circle cx="1240" cy="969" r="4" fill="#527da5"/>
+<path d="M480,309 C860,309 860,969 1240,969" fill="none" stroke="#8aa0b5" stroke-width="2"/>
+<circle cx="1240" cy="969" r="4" fill="#527da5"/>
+<rect x="40" y="60" width="440" height="178" rx="10" fill="white" stroke="#315d7d" stroke-width="2"/>
+<path d="M50,102 H470" stroke="#d5e1ea" stroke-width="1.5"/>
+<text x="56" y="89" font-family="Arial" font-size="19" font-weight="bold" fill="#17324d">ESTACIONAMENTO</text>
+<text x="58" y="128" font-family="Arial" font-size="17" fill="#136b52">PK cod_estacionamento</text>
+<text x="58" y="158" font-family="Arial" font-size="17" fill="#34495e">nome</text>
+<text x="58" y="188" font-family="Arial" font-size="17" fill="#34495e">endereco</text>
+<text x="58" y="218" font-family="Arial" font-size="17" fill="#34495e">capacidade_maxima</text>
+<rect x="40" y="250" width="440" height="118" rx="10" fill="white" stroke="#315d7d" stroke-width="2"/>
+<path d="M50,292 H470" stroke="#d5e1ea" stroke-width="1.5"/>
+<text x="56" y="279" font-family="Arial" font-size="19" font-weight="bold" fill="#17324d">FUNCIONARIO</text>
+<text x="58" y="318" font-family="Arial" font-size="17" fill="#136b52">PK cod_funcionario</text>
+<text x="58" y="348" font-family="Arial" font-size="17" fill="#34495e">nome</text>
+<rect x="40" y="390" width="440" height="178" rx="10" fill="white" stroke="#315d7d" stroke-width="2"/>
+<path d="M50,432 H470" stroke="#d5e1ea" stroke-width="1.5"/>
+<text x="56" y="419" font-family="Arial" font-size="19" font-weight="bold" fill="#17324d">CLIENTE</text>
+<text x="58" y="458" font-family="Arial" font-size="17" fill="#136b52">PK cod_cliente</text>
+<text x="58" y="488" font-family="Arial" font-size="17" fill="#34495e">nome</text>
+<text x="58" y="518" font-family="Arial" font-size="17" fill="#34495e">telefone</text>
+<text x="58" y="548" font-family="Arial" font-size="17" fill="#34495e">email</text>
+<rect x="40" y="570" width="440" height="118" rx="10" fill="white" stroke="#315d7d" stroke-width="2"/>
+<path d="M50,612 H470" stroke="#d5e1ea" stroke-width="1.5"/>
+<text x="56" y="599" font-family="Arial" font-size="19" font-weight="bold" fill="#17324d">MARCA</text>
+<text x="58" y="638" font-family="Arial" font-size="17" fill="#136b52">PK cod_marca</text>
+<text x="58" y="668" font-family="Arial" font-size="17" fill="#34495e">nome</text>
+<rect x="40" y="710" width="440" height="178" rx="10" fill="white" stroke="#315d7d" stroke-width="2"/>
+<path d="M50,752 H470" stroke="#d5e1ea" stroke-width="1.5"/>
+<text x="56" y="739" font-family="Arial" font-size="19" font-weight="bold" fill="#17324d">MODELO</text>
+<text x="58" y="778" font-family="Arial" font-size="17" fill="#136b52">PK cod_modelo</text>
+<text x="58" y="808" font-family="Arial" font-size="17" fill="#34495e">nome</text>
+<text x="58" y="838" font-family="Arial" font-size="17" fill="#34495e">carroceria</text>
+<text x="58" y="868" font-family="Arial" font-size="17" fill="#315d7d">FK cod_marca</text>
+<rect x="40" y="900" width="440" height="178" rx="10" fill="white" stroke="#315d7d" stroke-width="2"/>
+<path d="M50,942 H470" stroke="#d5e1ea" stroke-width="1.5"/>
+<text x="56" y="929" font-family="Arial" font-size="19" font-weight="bold" fill="#17324d">TARIFA</text>
+<text x="58" y="968" font-family="Arial" font-size="17" fill="#136b52">PK cod_tarifa</text>
+<text x="58" y="998" font-family="Arial" font-size="17" fill="#34495e">valor_hora</text>
+<text x="58" y="1028" font-family="Arial" font-size="17" fill="#34495e">data_inicio_vigencia</text>
+<text x="58" y="1058" font-family="Arial" font-size="17" fill="#34495e">data_fim_vigencia</text>
+<rect x="40" y="1110" width="440" height="178" rx="10" fill="white" stroke="#315d7d" stroke-width="2"/>
+<path d="M50,1152 H470" stroke="#d5e1ea" stroke-width="1.5"/>
+<text x="56" y="1139" font-family="Arial" font-size="19" font-weight="bold" fill="#17324d">LOJA_CONVENIADA</text>
+<text x="58" y="1178" font-family="Arial" font-size="17" fill="#136b52">PK cod_loja</text>
+<text x="58" y="1208" font-family="Arial" font-size="17" fill="#34495e">nome</text>
+<text x="58" y="1238" font-family="Arial" font-size="17" fill="#34495e">CNPJ</text>
+<text x="58" y="1268" font-family="Arial" font-size="17" fill="#34495e">telefone</text>
+<rect x="650" y="150" width="440" height="148" rx="10" fill="white" stroke="#315d7d" stroke-width="2"/>
+<path d="M660,192 H1080" stroke="#d5e1ea" stroke-width="1.5"/>
+<text x="666" y="179" font-family="Arial" font-size="19" font-weight="bold" fill="#17324d">VEICULO</text>
+<text x="668" y="218" font-family="Arial" font-size="17" fill="#136b52">PK placa</text>
+<text x="668" y="248" font-family="Arial" font-size="17" fill="#315d7d">FK cod_modelo</text>
+<text x="668" y="278" font-family="Arial" font-size="17" fill="#315d7d">FK cod_cliente (opcional)</text>
+<rect x="650" y="480" width="440" height="238" rx="10" fill="white" stroke="#315d7d" stroke-width="2"/>
+<path d="M660,522 H1080" stroke="#d5e1ea" stroke-width="1.5"/>
+<text x="666" y="509" font-family="Arial" font-size="19" font-weight="bold" fill="#17324d">CONTRATO</text>
+<text x="668" y="548" font-family="Arial" font-size="17" fill="#136b52">PK cod_contrato</text>
+<text x="668" y="578" font-family="Arial" font-size="17" fill="#315d7d">FK cod_cliente</text>
+<text x="668" y="608" font-family="Arial" font-size="17" fill="#315d7d">FK placa</text>
+<text x="668" y="638" font-family="Arial" font-size="17" fill="#34495e">data_inicio</text>
+<text x="668" y="668" font-family="Arial" font-size="17" fill="#34495e">data_fim</text>
+<text x="668" y="698" font-family="Arial" font-size="17" fill="#34495e">valor_mensal</text>
+<rect x="1240" y="90" width="440" height="298" rx="10" fill="white" stroke="#315d7d" stroke-width="2"/>
+<path d="M1250,132 H1670" stroke="#d5e1ea" stroke-width="1.5"/>
+<text x="1256" y="119" font-family="Arial" font-size="19" font-weight="bold" fill="#17324d">ESTADIA</text>
+<text x="1258" y="158" font-family="Arial" font-size="17" fill="#136b52">PK cod_estadia</text>
+<text x="1258" y="188" font-family="Arial" font-size="17" fill="#315d7d">FK placa</text>
+<text x="1258" y="218" font-family="Arial" font-size="17" fill="#315d7d">FK cod_estacionamento</text>
+<text x="1258" y="248" font-family="Arial" font-size="17" fill="#315d7d">FK cod_funcionario</text>
+<text x="1258" y="278" font-family="Arial" font-size="17" fill="#315d7d">FK cod_tarifa (opcional)</text>
+<text x="1258" y="308" font-family="Arial" font-size="17" fill="#315d7d">FK cod_loja (opcional)</text>
+<text x="1258" y="338" font-family="Arial" font-size="17" fill="#34495e">data_hora_entrada</text>
+<text x="1258" y="368" font-family="Arial" font-size="17" fill="#34495e">data_hora_saida</text>
+<rect x="1240" y="480" width="440" height="238" rx="10" fill="white" stroke="#315d7d" stroke-width="2"/>
+<path d="M1250,522 H1670" stroke="#d5e1ea" stroke-width="1.5"/>
+<text x="1256" y="509" font-family="Arial" font-size="19" font-weight="bold" fill="#17324d">PAGAMENTO</text>
+<text x="1258" y="548" font-family="Arial" font-size="17" fill="#136b52">PK cod_pagamento</text>
+<text x="1258" y="578" font-family="Arial" font-size="17" fill="#315d7d">FK cod_estadia (UNIQUE)</text>
+<text x="1258" y="608" font-family="Arial" font-size="17" fill="#315d7d">FK cod_funcionario</text>
+<text x="1258" y="638" font-family="Arial" font-size="17" fill="#34495e">valor</text>
+<text x="1258" y="668" font-family="Arial" font-size="17" fill="#34495e">forma_pagamento</text>
+<text x="1258" y="698" font-family="Arial" font-size="17" fill="#34495e">data_hora_pagamento</text>
+<rect x="650" y="860" width="440" height="178" rx="10" fill="white" stroke="#315d7d" stroke-width="2"/>
+<path d="M660,902 H1080" stroke="#d5e1ea" stroke-width="1.5"/>
+<text x="666" y="889" font-family="Arial" font-size="19" font-weight="bold" fill="#17324d">MENSALIDADE</text>
+<text x="668" y="928" font-family="Arial" font-size="17" fill="#136b52">PK/FK cod_contrato</text>
+<text x="668" y="958" font-family="Arial" font-size="17" fill="#136b52">PK competencia</text>
+<text x="668" y="988" font-family="Arial" font-size="17" fill="#34495e">data_vencimento</text>
+<text x="668" y="1018" font-family="Arial" font-size="17" fill="#34495e">data_pagamento</text>
+<rect x="1240" y="850" width="440" height="238" rx="10" fill="white" stroke="#315d7d" stroke-width="2"/>
+<path d="M1250,892 H1670" stroke="#d5e1ea" stroke-width="1.5"/>
+<text x="1256" y="879" font-family="Arial" font-size="19" font-weight="bold" fill="#17324d">OCORRENCIA</text>
+<text x="1258" y="918" font-family="Arial" font-size="17" fill="#136b52">PK cod_ocorrencia</text>
+<text x="1258" y="948" font-family="Arial" font-size="17" fill="#315d7d">FK cod_estadia</text>
+<text x="1258" y="978" font-family="Arial" font-size="17" fill="#315d7d">FK cod_funcionario</text>
+<text x="1258" y="1008" font-family="Arial" font-size="17" fill="#34495e">data_hora</text>
+<text x="1258" y="1038" font-family="Arial" font-size="17" fill="#34495e">tipo</text>
+<text x="1258" y="1068" font-family="Arial" font-size="17" fill="#34495e">descricao</text>
+<text x="40" y="1410" font-family="Arial" font-size="16" fill="#40566e">Legenda: PK = chave primária; FK = chave estrangeira. MARCA e MODELO vêm da base fornecida pelo professor.</text>
+</svg>
