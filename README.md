@@ -11,7 +11,7 @@ Os nomes de clientes e funcionários são plausíveis, mas fictícios, criados p
 - `Gabriel Nogueira Azevedo ` - RA `823147082`
 - `Henrico Magalhães `- RA `824133655`
 - ` Lara Guedes Coelho` - RA `82419169` 
-- `Sandro Souza de Oliveira' - RA '824127898'
+- `Sandro Souza de Oliveira` - RA `824127898`
 
 ## Conteúdo
 
